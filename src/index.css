@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* CORES */
+  --color-verde-primario: #047b8e;
+  --color-verde-secundario: #124c54;
+  --color-verde-terciario: #68cf6c;
+  --color-texto: #000000;
+  --color-branco: #ffffff;
+  --color-estrela: #fbbf24;
+
+  /* FONTE */
+  --font-sans: "Poppins", sans-serif;
+
+  /* BREAKPOINTS */
+  --breakpoint-sm: 36rem; /* a partir de 576px: celulares grandes / deitados */
+  --breakpoint-md: 48rem; /* a partir de 768px: tablets em pé */
+  --breakpoint-lg: 64rem; /* a partir de 1024px: tablets deitados e notebooks */
+  --breakpoint-xl: 75rem; /* a partir de 1200px: desktops */
+  --breakpoint-2xl: 90rem; /* a partir de 1440px: telas grandes / widescreen */
+}
