@@ -19,4 +19,5 @@
   --breakpoint-lg: 64rem; /* a partir de 1024px: tablets deitados e notebooks */
   --breakpoint-xl: 75rem; /* a partir de 1200px: desktops */
   --breakpoint-2xl: 90rem; /* a partir de 1440px: telas grandes / widescreen */
+  --breakpoint-menu: 58rem; /* a partir de 928px: menu horizontal (abaixo disso, hambúrguer) */
 }
