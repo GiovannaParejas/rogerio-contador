@@ -1,6 +1,7 @@
 import logoMenu from "../assets/logoMenu.svg";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import Botao from "./Botao";
 
 const linksMenu = [
   { texto: "Início", href: "#inicio" },
@@ -59,13 +60,7 @@ const Header = () => {
               </li>
             ))}
           </ul>
-          <a
-            href="https://wa.me/5511957969825?text=Ol%C3%A1%2C%20Rog%C3%A9rio!%20Quero%20melhorar%20a%20sa%C3%BAde%20financeira%20do%20meu%20neg%C3%B3cio."
-            className="font-semibold rounded-xl bg-verde-primario text-branco py-2 px-6 hover:bg-branco transition-colors duration-200 border-2 border-verde-primario hover:text-verde-primario focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-verde-primario self-start menu:py-3.5 menu:px-7.5 menu:rounded-full"
-            onClick={fecharMenu}
-          >
-            Contato
-          </a>
+          <Botao href="https://wa.me/5511957969825?text=Ol%C3%A1%2C%20Rog%C3%A9rio!%20Quero%20melhorar%20a%20sa%C3%BAde%20financeira%20do%20meu%20neg%C3%B3cio." onClick={fecharMenu} className="self-start rounded-xl px-6 py-2 menu:rounded-full menu:px-7.5 menu:py-3.5 border-2 border-verde-primario font-semibold">Contato</Botao>
         </nav>
       </div>
     </header>
