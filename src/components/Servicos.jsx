@@ -2,6 +2,7 @@ import iconeRelatorios from "../assets/icones/icone-relatorios.svg";
 import iconePlanejamento from "../assets/icones/icone-planejamento.svg";
 import iconeConsultor from "../assets/icones/icone-consultor.svg";
 import rogerioEscritorio from "../assets/rogerio-escritorio.webp";
+import TituloSecao from "./TituloSecao";
 
 const itens = [
   { icone: iconeRelatorios, texto: "Relatórios mensais de resultados" },
@@ -15,15 +16,10 @@ const Servicos = () => {
       id="servicos"
       className="px-6 py-10 sm:px-12.5 md:px-20 md:py-15 2xl:p-20 flex flex-col gap-7.5 sm:gap-8.75 md:gap-11.25"
     >
-      <div className="flex flex-col text-center gap-2.5">
-        <h2 className="font-bold text-[1.375rem] sm:text-[1.75rem] lg:text-[2.25rem]">
-          Muito além de um simples{" "}
-          <span className="text-verde-primario">serviço contábil</span>
-        </h2>
-        <p className="font-medium text-[0.9375rem] sm:text-[1rem] lg:text-[1.125rem] text-texto/80">
-          Eu vou além da simples entrega de guias de impostos para pagamentos.
-        </p>
-      </div>
+      <TituloSecao subtitulo="Eu vou além da simples entrega de guias de impostos para pagamentos.">
+        Muito além de um simples{" "}
+        <span className="text-verde-primario">serviço contábil</span>
+      </TituloSecao>
       <div className="flex flex-col gap-10 lg:flex-row lg:justify-center lg:gap-8 items-center max-w-300 w-full mx-auto">
         <img
           src={rogerioEscritorio}

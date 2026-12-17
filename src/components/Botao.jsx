@@ -4,13 +4,24 @@ const base =
 const variantes = {
   primario:
     "bg-verde-primario text-branco hover:bg-branco hover:text-verde-primario focus-visible:outline-verde-primario",
-    claro: "", // TODO: preencher com as cores dos botões brancos do original
+  claro:
+    "bg-branco text-verde-secundario hover:bg-transparent hover:text-branco focus-visible:outline-branco border-2 border-branco",
 };
 
-const Botao = ({ href, variante = "primario", className = "", children, ...props }) => {
+const Botao = ({
+  href,
+  variante = "primario",
+  className = "",
+  children,
+  ...props
+}) => {
+  const externo = href.startsWith("http");
+
   return (
     <a
       href={href}
+      target={externo ? "_blank" : undefined}
+      rel={externo ? "noopener noreferrer" : undefined}
       className={`${base} ${variantes[variante]} ${className}`}
       {...props}
     >
