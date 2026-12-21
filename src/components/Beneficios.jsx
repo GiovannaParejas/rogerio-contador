@@ -4,6 +4,7 @@ import iconeContabilidade from "../assets/icones/icone-contabilidade-consultiva.
 import iconeFoco from "../assets/icones/icone-foco-futuro.svg";
 import iconeAcompanhamento from "../assets/icones/icone-acompanhamento-continuo.svg";
 import Botao from "./Botao";
+import CardBeneficio from "./CardBeneficio";
 
 const itens = [
   {
@@ -36,7 +37,7 @@ const Beneficios = () => {
   return (
     <section
       id="beneficios"
-      className="bg-linear-90 from-verde-secundario to-verde-primario px-6 py-10 sm:px-12.5 md:py-20 md:px-15 lg:py-15 lg:px-20 flex flex-col gap-7.5 sm:gap-8.75 md:gap-11.25"
+      className="overflow-x-hidden bg-linear-90 from-verde-secundario to-verde-primario px-6 py-10 sm:px-12.5 md:py-20 md:px-15 lg:py-15 lg:px-20 flex flex-col gap-7.5 sm:gap-8.75 md:gap-11.25"
     >
       <TituloSecao
         variante="escuro"
@@ -45,27 +46,14 @@ const Beneficios = () => {
         Tenha mais controle do seu negócio
       </TituloSecao>
       <ul className="grid w-full grid-cols-1 gap-6.25 md:grid-cols-2 lg:w-3/4 lg:max-w-225 mx-auto">
-        {itens.map((item) => (
-          <li
+        {itens.map((item, indice) => (
+          <CardBeneficio
             key={item.titulo}
-            className="flex flex-col items-center text-center bg-branco py-6.25 px-7.5 rounded-xl gap-3.75"
-          >
-            <img
-              src={item.icone}
-              alt=""
-              width={70}
-              height={70}
-              className="size-15 sm:size-17.5"
-            />
-            <div className="flex flex-col gap-1.5">
-              <h3 className="text-texto font-bold text-[0.9375rem] sm:text-base lg:text-lg">
-                {item.titulo}
-              </h3>
-              <p className="text-texto/80 font-medium text-sm sm:text-[0.9375rem] lg:text-base">
-                {item.texto}
-              </p>
-            </div>
-          </li>
+            icone={item.icone}
+            titulo={item.titulo}
+            texto={item.texto}
+            lado={indice % 2 === 0 ? "esquerda" : "direita"}
+          />
         ))}
       </ul>
       <Botao
