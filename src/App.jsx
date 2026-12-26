@@ -4,6 +4,7 @@ import Servicos from "./components/Servicos";
 import Beneficios from "./components/Beneficios";
 import Sobre from "./components/Sobre"
 import Depoimentos from "./components/Depoimentos";
+import Cta from "./components/Cta";
 
 const App = () => {
   return (
@@ -14,6 +15,7 @@ const App = () => {
       <Beneficios/>
       <Sobre/>
       <Depoimentos/>
+      <Cta/>
     </div>
   );
 };

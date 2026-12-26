@@ -58,7 +58,7 @@ const Beneficios = () => {
       </ul>
       <Botao
         href="https://wa.me/5511957969825?text=Ol%C3%A1%2C%20Rog%C3%A9rio!%20Quero%20melhorar%20a%20sa%C3%BAde%20financeira%20do%20meu%20neg%C3%B3cio."
-        variante="claro"
+        variante="claroSecundario"
         className="self-center rounded-lg py-4 px-10 font-bold text-base sm:text-[1.0625rem] lg:text-lg"
       >
         Quero uma consultoria
