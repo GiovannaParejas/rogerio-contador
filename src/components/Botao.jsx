@@ -4,7 +4,9 @@ const base =
 const variantes = {
   primario:
     "bg-verde-primario text-branco hover:bg-branco hover:text-verde-primario focus-visible:outline-verde-primario",
-  claro:
+  claroPrimario:
+    "bg-branco text-verde-primario hover:bg-transparent hover:text-branco focus-visible:outline-branco border-2 border-branco",
+  claroSecundario:
     "bg-branco text-verde-secundario hover:bg-transparent hover:text-branco focus-visible:outline-branco border-2 border-branco",
 };
 
