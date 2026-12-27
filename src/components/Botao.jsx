@@ -28,6 +28,7 @@ const Botao = ({
       {...props}
     >
       {children}
+      {externo && <span className="sr-only"> (abre em nova aba)</span>}
     </a>
   );
 };
