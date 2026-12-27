@@ -9,6 +9,12 @@
   --color-branco: #ffffff;
   --color-estrela: #fbbf24;
   --color-borda-menu: #d1d5db;
+  --color-fundo-campo: #f7fafa;
+  --color-borda-campo: #e6eded;
+  --color-texto-suave: #5e7679;
+  --color-erro: #d62b2b;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-escuro: #1faa53;
 
   /* FONTE */
   --font-sans: "Poppins", sans-serif;
